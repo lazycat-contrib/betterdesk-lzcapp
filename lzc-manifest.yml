@@ -51,10 +51,10 @@ application:
             password: "{{ .U.admin_password }}"
 services:
   betterdesk:
-    # upstream: ghcr.io/unitronix/betterdesk:3.6.5
+    # upstream: ghcr.io/unitronix/betterdesk:3.6.7
     # 镜像模式（delivery.mode=mirror）发布到喵喵商店时，Action 会把此行改写为
     # ghcr.1ms.run/unitronix/betterdesk:<tag> 并要求 digest 匹配
-    image: ghcr.1ms.run/unitronix/betterdesk:3.6.5
+    image: ghcr.1ms.run/unitronix/betterdesk:3.6.7
     # 上游镜像内置 supervisor 以 betterdesk(10001) 运行两个子进程，
     # 但入口脚本需要 chown 数据卷并 su-exec，以 root 入场最稳
     user: root
